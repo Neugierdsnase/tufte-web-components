@@ -1,0 +1,110 @@
+{
+  "name": "tufte-web-components",
+  "version": "0.1.0",
+  "description": "Edward Tufte's typography as a set of framework-agnostic Lit web components, with real SSR (Declarative Shadow DOM) and client-themeable colors/fonts.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "tufte",
+    "typography",
+    "sidenotes",
+    "web-components",
+    "lit",
+    "ssr"
+  ],
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./ssr": {
+      "types": "./dist/ssr.d.ts",
+      "default": "./dist/ssr.js"
+    },
+    "./styles": {
+      "types": "./dist/styles.d.ts",
+      "default": "./dist/styles.js"
+    },
+    "./fonts": {
+      "types": "./dist/fonts.d.ts",
+      "default": "./dist/fonts.js"
+    },
+    "./tufte-article.js": {
+      "types": "./dist/tufte-article.d.ts",
+      "default": "./dist/tufte-article.js"
+    },
+    "./tufte-paragraph.js": {
+      "types": "./dist/tufte-paragraph.d.ts",
+      "default": "./dist/tufte-paragraph.js"
+    },
+    "./tufte-sidenote.js": {
+      "types": "./dist/tufte-sidenote.d.ts",
+      "default": "./dist/tufte-sidenote.js"
+    },
+    "./tufte-marginnote.js": {
+      "types": "./dist/tufte-marginnote.d.ts",
+      "default": "./dist/tufte-marginnote.js"
+    },
+    "./tufte-epigraph.js": {
+      "types": "./dist/tufte-epigraph.d.ts",
+      "default": "./dist/tufte-epigraph.js"
+    },
+    "./tufte-figure.js": {
+      "types": "./dist/tufte-figure.d.ts",
+      "default": "./dist/tufte-figure.js"
+    },
+    "./tufte-newthought.js": {
+      "types": "./dist/tufte-newthought.d.ts",
+      "default": "./dist/tufte-newthought.js"
+    },
+    "./et-book/*": "./et-book/*"
+  },
+  "files": [
+    "dist/",
+    "et-book/"
+  ],
+  "sideEffects": [
+    "./dist/tufte-*.js",
+    "./dist/index.js",
+    "./dist/fonts.js"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "lit": "^3.2.0"
+  },
+  "peerDependencies": {
+    "@lit-labs/ssr": "^3.2.2"
+  },
+  "peerDependenciesMeta": {
+    "@lit-labs/ssr": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@lit-labs/ssr": "^3.2.2",
+    "@storybook/addon-a11y": "^8.6.0",
+    "@storybook/addon-essentials": "^8.6.0",
+    "@storybook/web-components": "^8.6.0",
+    "@storybook/web-components-vite": "^8.6.0",
+    "@types/node": "^20.11.0",
+    "@vitest/browser": "^2.1.8",
+    "playwright": "^1.48.0",
+    "storybook": "^8.6.0",
+    "typescript": "^5.7.2",
+    "vite": "^5.4.11",
+    "vite-plugin-dts": "^4.3.0",
+    "vitest": "^2.1.8"
+  }
+}
